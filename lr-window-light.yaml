@@ -1,0 +1,8 @@
+# LR window light sensor (ex-ESPresense LR node, AtomS3 Lite)
+substitutions:
+  name: lr-window-light
+  friendly_name: LR Window Light
+  room: LR
+
+packages:
+  window_light: !include common/atoms3-window-light.yaml

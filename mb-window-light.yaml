@@ -1,0 +1,8 @@
+# MB window light sensor (ex-ESPresense MB node, AtomS3 Lite)
+substitutions:
+  name: mb-window-light
+  friendly_name: MB Window Light
+  room: MB
+
+packages:
+  window_light: !include common/atoms3-window-light.yaml
